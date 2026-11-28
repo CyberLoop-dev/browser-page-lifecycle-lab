@@ -9,7 +9,7 @@
 [![Stars](https://img.shields.io/github/stars/CyberLoop-dev/browser-page-lifecycle-lab?style=social)](https://github.com/CyberLoop-dev/browser-page-lifecycle-lab/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/CyberLoop-dev/browser-page-lifecycle-lab)](https://github.com/CyberLoop-dev/browser-page-lifecycle-lab/commits/main)
 
-<img src="public/assets/mark.svg" width="96" alt="Page Lifecycle Lab mark">
+<img src="assets/mark.svg" width="96" alt="Page Lifecycle Lab mark">
 
 </div>
 
