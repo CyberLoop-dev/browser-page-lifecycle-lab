@@ -1,0 +1,1 @@
+{"name":"browser-page-lifecycle-lab","version":"1.0.0","private":true,"description":"A local browser lab for page lifecycle and back-forward cache events.","scripts":{"start":"node server.js"}}

@@ -1,0 +1,6 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Page Lifecycle Lab</title><link rel="stylesheet" href="styles.css"></head>
+<body><header><p class="eyebrow">BROWSER EVENT EXPLORER</p><h1>Page Lifecycle Lab</h1><p>Observe visibility, page show/hide, freeze/resume, and back-forward cache signals.</p></header>
+<main><section class="card"><h2>Try a navigation</h2><p>Open the second local page, then use its Back button. The browser may restore this page from the back-forward cache.</p><a class="button" href="second.html">Open second page ↗</a><button id="clear" class="secondary">Clear event log</button></section>
+<section class="card"><div class="row"><h2>Event timeline</h2><span id="visibility">Visibility: —</span></div><ol id="log" aria-live="polite"></ol></section><p class="hint">Some lifecycle events are browser-specific. A pagehide event with persisted=true is a useful BFCache signal, not a guarantee of future restoration.</p></main>
+<script src="app.js"></script></body></html>
